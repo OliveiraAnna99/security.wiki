@@ -39,14 +39,23 @@ O próximo arquivo a ser descriptografado é o _SgTAPSra_ apresentado na imagem 
 
 Utilizaremos no processo de descriptografia desse arquivo o código de _**histograma.c**_ que recebe como parâmetro o valor mínimo de ocorrências que queremos encontrar no arquivo e o arquivo que desejamos analisar. 
 
-![image](https://user-images.githubusercontent.com/92751886/235318381-8fd80381-f9ea-42fd-80e0-386a577b62ad.png)
+```shell script 
+
+PS C:\Users\annao\college\cryptology> gcc histogram.c -o histogram
+PS C:\Users\annao\college\cryptology> ./histogram
+Prints the amount of occurrencies of each byte on a given file.
+The result is printed to standard output.
+
+C:\Users\annao\college\cryptology\histogram.exe <min> <file>
+  <min>  - Minimum amount of occurrencies.
+  <file> - File to read.
+
+```
 
 As maiores ocorrências encontradas foram as seguintes:
 ![image](https://user-images.githubusercontent.com/92751886/235318590-5bd38410-dc3c-42cd-93c5-045937451bad.png)
 
 Observamos a discrepância entre o maior número de ocorrências encontradas para o segundo e concluímos por meio do histograma que o caractere mais frequente em questão é o **hex 61** ou **dec 97** e o substituímos por null ou space.
-
-Link Table Ascii: `https://www.bbc.co.uk/bitesize/guides/zscvxfr/revision/4#:~:text=Extended%20ASCII%20is%20a%20version,is%20used%20for%20error%20checking).`
 
 
 ## Frequency of Letters
