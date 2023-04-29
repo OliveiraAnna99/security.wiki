@@ -26,6 +26,9 @@ Supondo que o _s_ no arquivo original corresponda a um caractere de espaço, uti
 
 ![image](https://user-images.githubusercontent.com/92751886/235317326-c70b718e-ab51-49dc-a5ec-34d6caf3ae2e.png)
 
+Salvamos a mensagem obtida dentro do diretório _decrypted_ que se encontra dentro do arquivo _data_ através do seguinte comando: 
+![image](https://user-images.githubusercontent.com/92751886/235317532-4764d5ea-620e-431a-b1a9-7f6e2d3651b1.png)
+
 
 Link Table Ascii: `https://www.bbc.co.uk/bitesize/guides/zscvxfr/revision/4#:~:text=Extended%20ASCII%20is%20a%20version,is%20used%20for%20error%20checking).`
 
