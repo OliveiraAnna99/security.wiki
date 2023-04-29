@@ -63,7 +63,15 @@ C:\Users\annao\college\cryptology\histogram.exe <min> <file>
 ```
 
 As maiores ocorrências encontradas foram as seguintes:
-![image](https://user-images.githubusercontent.com/92751886/235318590-5bd38410-dc3c-42cd-93c5-045937451bad.png)
+```console 
+
+61 1413
+62 34
+63 30
+64 13
+65 15
+
+```
 
 Observamos a discrepância entre o maior número de ocorrências encontradas para o segundo e concluímos por meio do histograma que o caractere mais frequente em questão é o **hex 61** ou **dec 97** e o substituímos por null ou space.
 
