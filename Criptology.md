@@ -30,6 +30,9 @@ Salvamos a mensagem obtida dentro do diretório _decrypted_ que se encontra dent
 ![image](https://user-images.githubusercontent.com/92751886/235317532-4764d5ea-620e-431a-b1a9-7f6e2d3651b1.png)
 
 O próximo arquivo a ser descriptografado é o _SgTAPSra_ apresentado na imagem abaixo.
+
+
+
 ![image](https://user-images.githubusercontent.com/92751886/235318172-b5f201cd-20e3-45c6-8120-4a515a096aee.png)
 
 
