@@ -6,8 +6,18 @@ A criptografia é uma das técnicas utilizadas como forma de proteção dos dado
 
 O processo de descriptogria, consiste em um conjunto de técnicas de engenharia que permite a reversão de um código criptografado, o arquivo abaixo é apenas um dos três arquivos disponibilizados pelo docente da disciplina. Utilizaremos os arquivos _**caesar.c**_ e _**histrogram.c**_ e para isso utilizarmos o gcc, criando a partir de um arquivo.c um executável que receberá dois parâmetros, sendo eles a chave e o arquivo que queremos aplica-la respectivamente
 
+```bash 
 
-![image](https://user-images.githubusercontent.com/92751886/235315438-de08f4e0-801b-4111-a7cd-5985ea63d57c.png)
+PS C:\Users\annao\college\cryptology> gcc caesar.c -o caesar
+PS C:\Users\annao\college\cryptology> ./caesar
+Caesar Cipher based encryption and decryption tool.
+The result is printed to standard output.
+
+C:\Users\annao\college\cryptology\caesar.exe <key> <file>
+  <key>  - Key used to encrypt or decrypt.
+  <file> - File to encrypt or decrypt.
+
+```
 
 O primeiro arquivo de nome _3CWp9sI1_ contêm o seguinte conteúdo, que pode ser exibido através do comando **cat**
 
