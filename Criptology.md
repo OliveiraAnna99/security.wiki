@@ -4,11 +4,18 @@ A criptografia é uma das técnicas utilizadas como forma de proteção dos dado
 
 # Cryptografy
 
-O processo de descriptogria, consiste em um conjunto de técnicas de engenharia que permite a reversão de um código criptografado, o arquivo abaixo é apenas um dos três arquivos disponibilizados pelo docente da disciplina. Utilizaremos os arquivos _**caesar.c** _e _**histrogram.c**_ e para isso utilizarmos o gcc, criando a partir de um arquivo.c um executável que receberá dois parâmetros, sendo eles a chave e o arquivo que queremos aplica-la respectivamente
+O processo de descriptogria, consiste em um conjunto de técnicas de engenharia que permite a reversão de um código criptografado, o arquivo abaixo é apenas um dos três arquivos disponibilizados pelo docente da disciplina. Utilizaremos os arquivos _**caesar.c**_e _**histrogram.c**_ e para isso utilizarmos o gcc, criando a partir de um arquivo.c um executável que receberá dois parâmetros, sendo eles a chave e o arquivo que queremos aplica-la respectivamente
 
 
 ![image](https://user-images.githubusercontent.com/92751886/235315438-de08f4e0-801b-4111-a7cd-5985ea63d57c.png)
 
-O primeiro arquivo de nome _3CWp9sI1_ contêm o seguinte conteúdo:
+O primeiro arquivo de nome _3CWp9sI1_ contêm o seguinte conteúdo, que pode ser exibido através do comando **cat**
+
+![image](https://user-images.githubusercontent.com/92751886/235315851-95c15cc1-40db-426f-843f-4d982a22d127.png)
+
+Estudando um pouco mais sobre a natureza de diferentes tipos de arquivos e a estruturação de palavras em diferentes idiomas, coletamos alguns dados uteis para o processo de descriptografia, visto que observamos uma ocorrência que pode nos indicar qual chave foi utilizada nesse arquivo. Damos a esse trecho o nome de hotspot. De maneira resumida, apenas com uma simples ação que consiste em "ler" o documento já encontramos duas possíveis chaves pra esse arquivo.
+
+
+
 
 ## Frequency of Letters
