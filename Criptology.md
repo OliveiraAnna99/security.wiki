@@ -36,7 +36,8 @@ O próximo arquivo a ser descriptografado é o _SgTAPSra_ apresentado na imagem 
 ![image](https://user-images.githubusercontent.com/92751886/235318172-b5f201cd-20e3-45c6-8120-4a515a096aee.png)
 
 
-Utilizaremos no processo de descriptografia desse arquivo o código de histograma
+Utilizaremos no processo de descriptografia desse arquivo o código de _**histograma.c**_ que recebe como parâmetro o valor mínimo de ocorrências que queremos encontrar no arquivo e o arquivo que desejamos analisar. 
+
 ![image](https://user-images.githubusercontent.com/92751886/235318381-8fd80381-f9ea-42fd-80e0-386a577b62ad.png)
 
 
