@@ -24,6 +24,8 @@ Estudando um pouco mais sobre a natureza de diferentes tipos de arquivos e a est
 
 Supondo que o _s_ no arquivo original corresponda a um caractere de espaço, utilizamos a tabela ascii para verificarmos a distância entre eles, realizando uma simples subtração na qual transformarmos o valor do caractere presente no arquivo criptografado no minuendo da nossa conta e o valor que supomos que ele corresponde, no nosso subtraendo, obtendo assim 115 - 32 = 83 que usaremos como chave. Para utilizarmos o valor obtido como chave devemos nos recordar de que a cifra de cesar consiste em um deslocamento do alfabeto, sendo assim devemos informar esse valor como parâmetro pro nosso algoritmo de criptografia como negativo para que este execute a operação inversa.
 
+![image](https://user-images.githubusercontent.com/92751886/235317326-c70b718e-ab51-49dc-a5ec-34d6caf3ae2e.png)
+
 
 Link Table Ascii: `https://www.bbc.co.uk/bitesize/guides/zscvxfr/revision/4#:~:text=Extended%20ASCII%20is%20a%20version,is%20used%20for%20error%20checking).`
 
