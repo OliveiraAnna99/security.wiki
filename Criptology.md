@@ -4,4 +4,4 @@ A criptografia é uma das técnicas utilizadas, como forma de proteção dos dad
 
 # Cryptografy
 
-Antes de darmos inicio ao processo de descriptogria, que consiste em um conjunto de técnicas de engenharia capaz de nos levarmos até a chave
+O processo de descriptogria, consiste em um conjunto de técnicas de engenharia que permite a reversão de um código criptografado. 
