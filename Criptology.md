@@ -40,6 +40,9 @@ Utilizaremos no processo de descriptografia desse arquivo o código de _**histog
 
 ![image](https://user-images.githubusercontent.com/92751886/235318381-8fd80381-f9ea-42fd-80e0-386a577b62ad.png)
 
+As maiores ocorrências encontradas foram as seguintes:
+![image](https://user-images.githubusercontent.com/92751886/235318590-5bd38410-dc3c-42cd-93c5-045937451bad.png)
+
 
 Link Table Ascii: `https://www.bbc.co.uk/bitesize/guides/zscvxfr/revision/4#:~:text=Extended%20ASCII%20is%20a%20version,is%20used%20for%20error%20checking).`
 
