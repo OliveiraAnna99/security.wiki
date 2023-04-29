@@ -16,11 +16,11 @@ O primeiro arquivo de nome _3CWp9sI1_ contêm o seguinte conteúdo, que pode ser
 Estudando um pouco mais sobre a natureza de diferentes tipos de arquivos e a estruturação de palavras em diferentes idiomas, coletamos alguns dados uteis para o processo de descriptografia, visto que observamos uma ocorrência que pode nos indicar qual chave foi utilizada nesse arquivo. Damos a esse trecho o nome de hotspot. De maneira resumida, apenas com uma simples ação que consiste em "ler" o documento já encontramos duas possíveis chaves pra esse arquivo. Visto que em nenhuma língua conhecida pelo homem existe a ocorrência de uma letra que se repete sequencialmente mais que 3 vezes, podemos concluir que o _"s"_ indicado na mensagem pode corresponder a um caráter de espaço ou até mesmo nulo, isso porque a base utilizada na codificação possuí 256 símbolos. 
 
 ## Table ASCII
-|DEC| HEX | CARACTER| |DEC | HEX | CARACTER| 
-|----|----|-------|--|--|----|-------|
-| 32 |20| Space ||98 |62| b |
-| 97 |61| a     ||99 |63| c |
-| 115 |73| s     ||100 |64| s |
+|DEC| HEX | CARACTER| |DEC | HEX | CARACTER| |DEC | HEX | CARACTER|
+|----|----|-------|--|--|----|-------|--|----|----|--------|
+| 32 |20| Space ||98 |62| b ||00 | 00 | NULL |
+| 97 |61| a     ||99 |63| c ||101 | 65 | e |
+| 115 |73| s     ||100 |64| d||102 | 66 | f |
 
 
 Supondo que o _s_ no arquivo original corresponda a um caractere de espaço, utilizamos a tabela ascii para verificarmos a distância entre eles, realizando uma simples subtração na qual transformarmos o valor do caractere presente no arquivo criptografado no minuendo da nossa conta e o valor que supomos que ele corresponde, no nosso subtraendo, obtendo assim 115 - 32 = 83 que usaremos como chave. Para utilizarmos o valor obtido como chave devemos nos recordar de que a cifra de cesar consiste em um deslocamento do alfabeto, sendo assim devemos informar esse valor como parâmetro pro nosso algoritmo de criptografia como negativo para que este execute a operação inversa.
