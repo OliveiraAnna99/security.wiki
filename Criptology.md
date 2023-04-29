@@ -1,5 +1,5 @@
 # Introduction 
-A criptografia é uma das técnicas utilizadas, como forma de proteção dos dados, esse por sua vez é um dos principais tópicos abordados ao longo da disciplina de segurança da informação, visto que este é um de seus fundamentos.
+A criptografia é uma das técnicas utilizadas como forma de proteção dos dados, sendo este um dos principais tópicos discutidos ao longo da disciplina de segurança da informação. Tendo em vista que esse é um de seus fundamentos, o presente documento tem por objetivo registrar os procedimentos utilizados para a obtenção da chave de cada um dos arquivos criptografados por meio da cifra de cesar, bem como entender o que torna um método criptográfico mais fácil ou mais difícil de ser quebrado.
 
 
 # Cryptografy
