@@ -6,7 +6,7 @@ A criptografia é uma das técnicas utilizadas como forma de proteção dos dado
 
 O processo de descriptogria, consiste em um conjunto de técnicas de engenharia que permite a reversão de um código criptografado, o arquivo abaixo é apenas um dos três arquivos disponibilizados pelo docente da disciplina. Utilizaremos os arquivos _**caesar.c**_ e _**histrogram.c**_ e para isso utilizarmos o gcc, criando a partir de um arquivo.c um executável que receberá dois parâmetros, sendo eles a chave e o arquivo que queremos aplica-la respectivamente
 
-```bash 
+```shell
 
 PS C:\Users\annao\college\cryptology> gcc caesar.c -o caesar
 PS C:\Users\annao\college\cryptology> ./caesar
