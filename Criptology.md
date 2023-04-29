@@ -36,6 +36,10 @@ O próximo arquivo a ser descriptografado é o _SgTAPSra_ apresentado na imagem 
 ![image](https://user-images.githubusercontent.com/92751886/235318172-b5f201cd-20e3-45c6-8120-4a515a096aee.png)
 
 
+Utilizaremos no processo de descriptografia desse arquivo o código de histograma
+![image](https://user-images.githubusercontent.com/92751886/235318381-8fd80381-f9ea-42fd-80e0-386a577b62ad.png)
+
+
 Link Table Ascii: `https://www.bbc.co.uk/bitesize/guides/zscvxfr/revision/4#:~:text=Extended%20ASCII%20is%20a%20version,is%20used%20for%20error%20checking).`
 
 
