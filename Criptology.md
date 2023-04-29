@@ -38,7 +38,12 @@ Supondo que o _s_ no arquivo original corresponda a um caractere de espaço, uti
 ![image](https://user-images.githubusercontent.com/92751886/235317326-c70b718e-ab51-49dc-a5ec-34d6caf3ae2e.png)
 
 Salvamos a mensagem obtida dentro do diretório _decrypted_ que se encontra dentro do arquivo _data_ através do seguinte comando: 
-![image](https://user-images.githubusercontent.com/92751886/235317532-4764d5ea-620e-431a-b1a9-7f6e2d3651b1.png)
+
+```bash
+
+PS C:\Users\annao\college\cryptology> ./caesar -83 data/3CWp9sI1 >  data/decrypted/3CWp9sI1
+
+```
 
 O próximo arquivo a ser descriptografado é o _SgTAPSra_ apresentado na imagem abaixo.
 
