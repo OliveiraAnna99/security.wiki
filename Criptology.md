@@ -15,6 +15,7 @@ O primeiro arquivo de nome _3CWp9sI1_ contêm o seguinte conteúdo, que pode ser
 
 Estudando um pouco mais sobre a natureza de diferentes tipos de arquivos e a estruturação de palavras em diferentes idiomas, coletamos alguns dados uteis para o processo de descriptografia, visto que observamos uma ocorrência que pode nos indicar qual chave foi utilizada nesse arquivo. Damos a esse trecho o nome de hotspot. De maneira resumida, apenas com uma simples ação que consiste em "ler" o documento já encontramos duas possíveis chaves pra esse arquivo. Visto que em nenhuma língua conhecida pelo homem existe a ocorrência de uma letra que se repete sequencialmente mais que 3 vezes, podemos concluir que o _"s"_ indicado na mensagem pode corresponder a um caráter de espaço ou até mesmo nulo, isso porque a base utilizada na codificação possuí 256 símbolos. 
 
+Link Table Ascii: `https://www.bbc.co.uk/bitesize/guides/zscvxfr/revision/4#:~:text=Extended%20ASCII%20is%20a%20version,is%20used%20for%20error%20checking).`
 
 
 ## Frequency of Letters
