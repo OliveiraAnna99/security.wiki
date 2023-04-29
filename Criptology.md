@@ -17,6 +17,5 @@ Estudando um pouco mais sobre a natureza de diferentes tipos de arquivos e a est
 
 
 
-
 ## Frequency of Letters
 
