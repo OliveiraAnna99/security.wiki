@@ -6,7 +6,7 @@ A criptografia é uma das técnicas utilizadas como forma de proteção dos dado
 
 O processo de descriptogria, consiste em um conjunto de técnicas de engenharia que permite a reversão de um código criptografado, o arquivo abaixo é apenas um dos três arquivos disponibilizados pelo docente da disciplina. Utilizaremos os arquivos _**caesar.c**_ e _**histrogram.c**_ e para isso utilizarmos o gcc, criando a partir de um arquivo.c um executável que receberá dois parâmetros, sendo eles a chave e o arquivo que queremos aplica-la respectivamente
 
-```shell
+```console 
 
 PS C:\Users\annao\college\cryptology> gcc caesar.c -o caesar
 PS C:\Users\annao\college\cryptology> ./caesar
@@ -21,7 +21,7 @@ C:\Users\annao\college\cryptology\caesar.exe <key> <file>
 
 O primeiro arquivo de nome _3CWp9sI1_ contêm o seguinte conteúdo, que pode ser exibido através do comando **cat**
 
-```bash
+```console 
 PS C:\Users\annao\college\cryptology> cat 3CWp9sI1
 ```
 
@@ -50,7 +50,7 @@ Supondo que o _s_ no arquivo original corresponda a um caractere de espaço, uti
 
 Salvamos a mensagem obtida dentro do diretório _decrypted_ que se encontra dentro do arquivo _data_ através do seguinte comando: 
 
-```bash
+```console
 
 PS C:\Users\annao\college\cryptology> ./caesar -83 data/3CWp9sI1 >  data/decrypted/3CWp9sI1
 
@@ -65,7 +65,7 @@ O próximo arquivo a ser descriptografado é o _SgTAPSra_ apresentado na imagem 
 
 Utilizaremos no processo de descriptografia desse arquivo o código de _**histograma.c**_ que recebe como parâmetro o valor mínimo de ocorrências que queremos encontrar no arquivo e o arquivo que desejamos analisar. 
 
-```shell script 
+```console
 
 PS C:\Users\annao\college\cryptology> gcc histogram.c -o histogram
 PS C:\Users\annao\college\cryptology> ./histogram
@@ -89,7 +89,11 @@ As maiores ocorrências encontradas foram as seguintes:
 ...
 ```
 
-Observamos a discrepância entre o maior número de ocorrências encontradas para o segundo e concluímos por meio do histograma que o caractere mais frequente em questão é o **hex 61** ou **dec 97** e o substituímos por null ou space.
+Observamos a discrepância entre o maior número de ocorrências encontradas para o segundo e concluímos por meio do histograma que o caractere mais frequente em questão é o **HEX: 61** ou **DEC 97** e visto que há uma diferença considerável entre ambas, podemos concluir que provavelmente esse não é um caractere comum como "a, b, c..." então supomos que ele represente um Space ou elemento nulo. Nesse caso ele é referente a um elemento NULL. Sendo NULL o valor decimal 00 e 'a' sendo o valor decimal 97, fazemos novamente uma operação de subtração simples, dada por: 97 - 0 = 97
+
+```console
+PS C:\Users\annao\college\cryptology> ./caesar -97 SgTAPSra
+```
 
 
 ## Frequency of Letters
